@@ -1,0 +1,11 @@
+# Local Setup
+
+npm install
+npx prisma migrate dev
+npm run dev
+
+Environment Variables
+
+DATABASE_URL=
+NEXTAUTH_SECRET=
+GEMINI_API_KEY=
